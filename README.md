@@ -1,2 +1,2 @@
-# larionline-school.github.io-home
+# larionline-school.github.io/home
 LariONline school: безкоштовні онлайн-інструменти для вивчення математики. 3D-лабораторія проєкцій, робочі аркуші, дошка й ігри для учнів
