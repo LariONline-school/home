@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LariONline school</title>
+<meta name="description" content="LariONline school — освітній проєкт, який відкритий онлайн: 3D калькулятор, 2D калькулятор-дошка, робочі аркуші та ігри для уроків математики й інформатики.">
+<!-- Тема застосовується до відмалювання сторінки, щоб не було миготіння. Ключ THEME_KEY має збігатися з js/home.js -->
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Inter:wght@400;600;800&family=Pangolin&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div class="page">
+
+<header class="site-header">
+  <div class="brand">
+    <!-- Логотип завжди світлий: фон кружечка не залежить від теми. Клік збільшує, як аватарку -->
+    <button class="avatar" id="logoBtn" type="button" aria-label="Збільшити логотип">
+      <img src="assets/lari-logo.svg" alt="Лабрадор в окулярах — логотип LariONline school" width="56" height="56">
+    </button>
+    <a class="brand-name" href="./">LariONline school</a>
+  </div>
+  <nav class="nav" aria-label="Розділи сайту">
+    <!-- TODO: підставте реальні посилання на розділи -->
+    <a href="https://larionline-school.github.io/projection/">3D калькулятор</a>
+    <a href="#">2D дошка</a>
+    <a href="#">Аркуші</a>
+    <a href="#">Ігри</a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Змінити тему">
+      <svg class="i-moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Ласкаво просимо до LariONline school – освітнього проєкту, який відкритий онлайн</h1>
+    <p>Інтерактивні інструменти, робочі аркуші та ігри для уроків математики й інформатики — в одному місці.</p>
+    <div class="btns">
+      <a class="btn" href="https://larionline-school.github.io/projection/">Відкрити 3D лабораторію</a>
+      <a class="btn btn-outline" href="#sections">Усі розділи</a>
+    </div>
+  </div>
+  <div class="scene">
+    <div class="scene-frame"><canvas id="sceneCanvas" tabindex="0" aria-label="Куб і лампа. Перетягуйте лампу, щоб змінити тінь, або будь-яке інше місце, щоб крутити сцену. З клавіатури: стрілки рухають лампу, Shift і стрілки крутять сцену"></canvas></div>
+    <div class="scene-ctl">
+      <span>Тягни лампу — тінь рухається. Тягни будь-де — куб крутиться</span>
+      <label>Висота <input id="lampHeight" type="range" min="2.2" max="3.8" step="0.05" value="3.2"></label>
+    </div>
+  </div>
+</section>
+
+<section id="sections" class="sections">
+  <h2>Розділи</h2>
+  <div class="cards">
+    <a class="card card-green" href="#">
+      <span class="card-top">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg>
+        <span class="badge badge-ok">Доступно</span>
+      </span>
+      <h3>3D калькулятор</h3>
+      <p>Будуйте точки, прямі та площини в просторі, дивіться проєкції й тіні.</p>
+      <span class="card-go">Відкрити лабораторію →</span>
+    </a>
+    <div class="card card-terracotta">
+      <span class="card-top">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 13l3-4 3 3 3-5"/></svg>
+        <span class="badge">Незабаром</span>
+      </span>
+      <h3>2D калькулятор-дошка</h3>
+      <p>Побудови й графіки на полотні, яке зручно показувати класу.</p>
+    </div>
+    <div class="card card-wine">
+      <span class="card-top">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg>
+        <span class="badge">Незабаром</span>
+      </span>
+      <h3>Робочі аркуші</h3>
+      <p>Аркуші з різних тем — для друку та роботи на уроці.</p>
+    </div>
+    <div class="card card-sage">
+      <span class="card-top">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="15" r="1"/><circle cx="12" cy="12" r="1"/></svg>
+        <span class="badge">Незабаром</span>
+      </span>
+      <h3>Ігри</h3>
+      <p>Короткі ігри, що тренують математику та логіку.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <span>© LariONline school · для уроків математики та інформатики</span>
+  <!-- TODO: підставте свою кнопку/посилання зв’язку (як у js/29-contact.js лабораторії) -->
+  <a href="#">Зв’язатися</a>
+</footer>
+</div>
+
+<!-- Збільшений логотип -->
+<dialog id="logoDialog" aria-label="Логотип LariONline school">
+  <div class="plate">
+    <img src="assets/lari-logo.svg" alt="Лабрадор в окулярах — логотип LariONline school">
+    <button class="plate-close" id="logoClose" type="button" aria-label="Закрити">✕</button>
+  </div>
+</dialog>
+
+<script src="js/home.js"></script>
+</body>
+</html>
