@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LariONline school</title>
-<meta name="description" content="LariONline school — освітній проєкт, який відкритий онлайн: 3D калькулятор, 2D калькулятор-дошка, робочі аркуші та ігри для уроків математики й інформатики.">
+<meta name="description" content="LariONline school: освітній проєкт, який відкритий онлайн. 3D калькулятор, 2D калькулятор-дошка, робочі аркуші та ігри для уроків математики й інформатики.">
 <!-- Тема застосовується до відмалювання сторінки, щоб не було миготіння. Ключ THEME_KEY має збігатися з js/home.js -->
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
   <div class="brand">
     <!-- Логотип завжди світлий: фон кружечка не залежить від теми. Клік збільшує, як аватарку -->
     <button class="avatar" id="logoBtn" type="button" aria-label="Збільшити логотип">
-      <img src="assets/lari-logo.svg" alt="Лабрадор в окулярах — логотип LariONline school" width="56" height="56">
+      <img src="assets/lari-logo.svg" alt="Логотип LariONline school: лабрадор в окулярах" width="56" height="56">
     </button>
     <a class="brand-name" href="./">LariONline school</a>
   </div>
@@ -39,7 +39,7 @@
 <main>
 <section class="hero">
   <div class="hero-text">
-    <h1>Ласкаво просимо до LariONline school – освітнього проєкту, який відкритий онлайн</h1>
+    <h1>Ласкаво просимо до LariONline school, освітнього проєкту, який відкритий онлайн</h1>
     <p>Інтерактивні інструменти, робочі аркуші та ігри для уроків математики й інформатики в одному місці.</p>
     <div class="btns">
       <a class="btn" href="https://larionline-school.github.io/projection/">Відкрити 3D лабораторію</a>
@@ -49,7 +49,7 @@
   <div class="scene">
     <div class="scene-frame"><canvas id="sceneCanvas" tabindex="0" aria-label="Куб і лампа. Перетягуйте лампу, щоб змінити тінь, або будь-яке інше місце, щоб крутити сцену. З клавіатури: стрілки рухають лампу, Shift і стрілки крутять сцену"></canvas></div>
     <div class="scene-ctl">
-      <span>Тягни лампу – тінь рухається. Тягни будь-де — куб крутиться</span>
+      <span>Тягни лампу, і тінь рухається. Тягни будь-де, і куб крутиться</span>
       <label>Висота <input id="lampHeight" type="range" min="2.2" max="3.8" step="0.05" value="3.2"></label>
     </div>
   </div>
@@ -58,14 +58,14 @@
 <section id="sections" class="sections">
   <h2>Розділи</h2>
   <div class="cards">
-    <a class="card card-green" href="#">
+    <a class="card card-green" href="https://larionline-school.github.io/projection/">
       <span class="card-top">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg>
         <span class="badge badge-ok">Доступно</span>
       </span>
       <h3>3D калькулятор</h3>
       <p>Будуйте точки, прямі та площини в просторі, дивіться проєкції й тіні.</p>
-      <span class="card-go">Відкрити лабораторію →</span>
+      <span class="btn">Відкрити лабораторію →</span>
     </a>
     <div class="card card-terracotta">
       <span class="card-top">
@@ -81,7 +81,7 @@
         <span class="badge">Незабаром</span>
       </span>
       <h3>Робочі аркуші</h3>
-      <p>Аркуші з різних тем — для друку та роботи на уроці.</p>
+      <p>Аркуші з різних тем для друку та роботи на уроці.</p>
     </div>
     <div class="card card-sage">
       <span class="card-top">
@@ -105,7 +105,7 @@
 <!-- Збільшений логотип -->
 <dialog id="logoDialog" aria-label="Логотип LariONline school">
   <div class="plate">
-    <img src="assets/lari-logo.svg" alt="Лабрадор в окулярах — логотип LariONline school">
+    <img src="assets/lari-logo.svg" alt="Логотип LariONline school: лабрадор в окулярах">
     <button class="plate-close" id="logoClose" type="button" aria-label="Закрити">✕</button>
   </div>
 </dialog>
